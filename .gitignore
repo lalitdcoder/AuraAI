@@ -1,0 +1,39 @@
+# Xcode
+#
+# gitignore contributors: checkout the `Xcode.gitignore` on GitHub
+
+## Build results
+build/
+DerivedData/
+*.moved-aside
+*.app
+*.framework
+*.xctest
+*.bundle
+
+## Dependency Manager
+Pods/
+.build/
+
+## User Settings
+*.xcuserdata
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+
+## Source Control
+*.xccheckout
+*.swp
+*.lock
+
+## macOS
+.DS_Store
+
+## Swift Package Manager
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/xcuserdata/
+
+## Misc
+*.xcbkptlist
+*.xcuserstate
