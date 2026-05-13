@@ -29,6 +29,8 @@ enum ModelAvailability {
 protocol ModelServiceProtocol: Sendable {
     var availability: ModelAvailability { get async }
     func generateStream(prompt: String) -> AsyncThrowingStream<StreamToken, Error>
+    /// Generates a short title summarising the given exchange. Returns nil on failure.
+    func generateTitle(userPrompt: String, assistantReply: String) async -> String?
 }
 
 // MARK: - Live Implementation
@@ -38,19 +40,22 @@ protocol ModelServiceProtocol: Sendable {
 /// ViewModel layer rather than inside the model context.
 actor ModelService: ModelServiceProtocol {
 
-    // MARK: System prompt
-    // `let` constants on an actor are immutable and nonisolated-accessible.
-    private let systemPrompt = """
+    // MARK: System prompts
+    private let chatSystemPrompt = """
     You are Aura, a thoughtful and concise AI assistant running entirely on-device. \
     You have no internet access. Respond clearly and helpfully. \
-    Keep answers focused and avoid unnecessary padding.
+    Keep answers focused and avoid unnecessary padding. \
+    When writing code, use fenced Markdown code blocks with the language identifier.
+    """
+
+    private let titleSystemPrompt = """
+    You are a title generator. Given a user message and an AI response, \
+    produce a 3–5 word title that captures the topic. \
+    Return ONLY the title — no quotes, no punctuation at the end, no explanation.
     """
 
     // MARK: Availability
 
-    /// Marked `nonisolated` so the actor satisfies the Sendable protocol requirement
-    /// without an isolation mismatch. `SystemLanguageModel.default` is safe to
-    /// read from any concurrency context.
     nonisolated var availability: ModelAvailability {
         get async {
             let model = SystemLanguageModel.default
@@ -58,8 +63,6 @@ actor ModelService: ModelServiceProtocol {
             case .available:
                 return .available
             case .unavailable(let reason):
-                // UnavailableReason is not Error — use String(describing:) instead
-                // of the non-existent .localizedDescription.
                 return .unavailable(reason: String(describing: reason))
             @unknown default:
                 return .unavailable(reason: "Unknown availability state.")
@@ -67,15 +70,12 @@ actor ModelService: ModelServiceProtocol {
         }
     }
 
-    // MARK: Streaming
+    // MARK: Chat Streaming
 
     /// Returns an `AsyncThrowingStream` that yields one `StreamToken` per new
-    /// piece of text. `streamResponse` emits cumulative `Snapshot` values, so
-    /// we diff against `previousLength` and yield only the new delta each time.
+    /// piece of text. Uses a String.Index cursor for robust Unicode-safe diffing.
     nonisolated func generateStream(prompt: String) -> AsyncThrowingStream<StreamToken, Error> {
-        // Capturing the `let` constant is safe from a nonisolated context
-        // because immutable actor-stored `let`s are inherently Sendable.
-        let systemPrompt = self.systemPrompt
+        let systemPrompt = self.chatSystemPrompt
 
         return AsyncThrowingStream { continuation in
             Task {
@@ -85,18 +85,20 @@ actor ModelService: ModelServiceProtocol {
                         instructions: systemPrompt
                     )
 
-                    var previousLength = 0
+                    var previousIndex: String.Index? = nil
+
                     for try await snapshot in session.streamResponse(to: prompt) {
                         guard !Task.isCancelled else { break }
-                        // snapshot.content is Content.PartiallyGenerated, which
-                        // resolves to String when Content == String. It holds the
-                        // full accumulated response so far — we diff to get the delta.
+
                         let fullText = snapshot.content
-                        let newText = String(fullText.dropFirst(previousLength))
+                        let startIndex = previousIndex ?? fullText.startIndex
+                        guard startIndex < fullText.endIndex else { continue }
+
+                        let newText = String(fullText[startIndex...])
                         if !newText.isEmpty {
                             continuation.yield(StreamToken(text: newText))
                         }
-                        previousLength = fullText.count
+                        previousIndex = fullText.endIndex
                     }
 
                     continuation.finish()
@@ -104,6 +106,31 @@ actor ModelService: ModelServiceProtocol {
                     continuation.finish(throwing: error)
                 }
             }
+        }
+    }
+
+    // MARK: Title Generation
+
+    /// Runs a separate, non-streaming inference call to produce a compact title.
+    /// Runs nonisolated so it can be awaited from @MainActor code without a hop.
+    nonisolated func generateTitle(userPrompt: String, assistantReply: String) async -> String? {
+        let systemPrompt = self.titleSystemPrompt
+        let combinedPrompt = """
+        User: \(userPrompt)
+        Assistant: \(assistantReply.prefix(400))
+        """
+        do {
+            let session = LanguageModelSession(
+                model: .default,
+                instructions: systemPrompt
+            )
+            let response = try await session.respond(to: combinedPrompt)
+            let title = response.content
+                .trimmingCharacters(in: .whitespacesAndNewlines)
+                .trimmingCharacters(in: CharacterSet(charactersIn: "\"'"))
+            return title.isEmpty ? nil : title
+        } catch {
+            return nil
         }
     }
 }
@@ -135,5 +162,10 @@ actor MockModelService: ModelServiceProtocol {
                 continuation.finish()
             }
         }
+    }
+
+    nonisolated func generateTitle(userPrompt: String, assistantReply: String) async -> String? {
+        try? await Task.sleep(for: .milliseconds(200))
+        return "Mock Chat Title"
     }
 }

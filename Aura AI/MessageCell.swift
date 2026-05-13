@@ -2,8 +2,8 @@
 //  MessageCell.swift
 //  Aura AI
 //
-//  Individual chat bubble. User messages use a solid accent pill;
-//  assistant messages use the native Liquid Glass material.
+//  Individual chat bubble. User messages use a solid accent gradient pill;
+//  assistant messages use the native Liquid Glass material with Markdown rendering.
 //
 
 import SwiftUI
@@ -35,6 +35,8 @@ struct MessageCell: View {
     }
 
     // MARK: - User Bubble
+    // Solid indigo-to-violet gradient pill. Text is always white so it pops
+    // against the saturated background in both light and dark modes.
 
     private var userBubble: some View {
         Text(message.text)
@@ -51,9 +53,8 @@ struct MessageCell: View {
                 ),
                 in: RoundedRectangle(cornerRadius: bubbleRadius, style: .continuous)
             )
-            .shadow(color: Color(hue: 0.64, saturation: 0.8, brightness: 0.7).opacity(0.4),
+            .shadow(color: Color(hue: 0.64, saturation: 0.8, brightness: 0.7).opacity(0.35),
                     radius: 12, x: 0, y: 6)
-            // containerRelativeFrame replaces deprecated UIScreen.main on iOS 26.
             .containerRelativeFrame(.horizontal, alignment: .trailing) { width, _ in
                 min(width, width * maxWidthFraction)
             }
@@ -66,6 +67,8 @@ struct MessageCell: View {
     }
 
     // MARK: - Assistant Bubble
+    // Liquid Glass material with a very subtle indigo tint overlay so it reads
+    // as "Aura's colour" while remaining readable over both mesh backgrounds.
 
     private var assistantBubble: some View {
         HStack(alignment: .bottom, spacing: 0) {
@@ -93,27 +96,14 @@ struct MessageCell: View {
                         .padding(.horizontal, 16)
                         .padding(.vertical, 14)
                 } else {
-                    // Text + Text concatenation is deprecated in iOS 26.
-                    // Render the streaming cursor as a separate overlay instead.
-                    Text(message.text)
-                        .font(.body)
-                        .foregroundStyle(.primary)
-                        .padding(.horizontal, 16)
-                        .padding(.vertical, 12)
-                        .overlay(alignment: .bottomTrailing) {
-                            if isStreaming {
-                                Text("▎")
-                                    .font(.body)
-                                    .foregroundStyle(.secondary)
-                                    .padding(.trailing, 16)
-                                    .padding(.bottom, 12)
-                            }
-                        }
-                        .textSelection(.enabled)
+                    markdownBubbleContent
                 }
             }
-            .glassEffect(.regular, in: RoundedRectangle(cornerRadius: bubbleRadius, style: .continuous))
-            // containerRelativeFrame replaces deprecated UIScreen.main on iOS 26.
+            // Subtle indigo tint on top of the standard glass material.
+            .glassEffect(
+                .regular.tint(Color(hue: 0.63, saturation: 0.4, brightness: 0.9).opacity(0.08)),
+                in: RoundedRectangle(cornerRadius: bubbleRadius, style: .continuous)
+            )
             .containerRelativeFrame(.horizontal, alignment: .leading) { width, _ in
                 min(width, width * maxWidthFraction)
             }
@@ -124,6 +114,29 @@ struct MessageCell: View {
                 .combined(with: .opacity),
             removal: .opacity
         ))
+    }
+
+    // MARK: - Markdown Content
+
+    /// Renders the assistant's reply with full Markdown support.
+    /// The streaming cursor is overlaid so it doesn't interfere with layout.
+    @ViewBuilder
+    private var markdownBubbleContent: some View {
+        Text(.init(message.text))          // LocalizedStringKey initialiser enables Markdown
+            .font(.body)
+            .foregroundStyle(.primary)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+            .overlay(alignment: .bottomTrailing) {
+                if isStreaming {
+                    Text("▎")
+                        .font(.body)
+                        .foregroundStyle(.secondary)
+                        .padding(.trailing, 16)
+                        .padding(.bottom, 12)
+                }
+            }
+            .textSelection(.enabled)
     }
 }
 
@@ -163,10 +176,20 @@ private struct ThinkingDotsView: View {
     .background(Color(.systemGroupedBackground))
 }
 
-#Preview("Assistant Message") {
+#Preview("Assistant Message — Markdown") {
     MessageCell(
         message: ChatMessage(
-            text: "FoundationModels is Apple's first-party SDK for running large language models on-device via the Neural Engine. It exposes a session-based async streaming API with no network dependency.",
+            text: """
+            Sure! Here's a quick example:
+
+            ```swift
+            let session = LanguageModelSession(model: .default)
+            let response = try await session.respond(to: "Hello!")
+            ```
+
+            - **Fast**: runs on the Neural Engine
+            - **Private**: no network calls
+            """,
             role: .assistant
         ),
         isStreaming: false

@@ -128,16 +128,46 @@ struct ChatView: View {
                 }
             }
             .safeAreaInset(edge: .bottom, spacing: 0) {
-                FloatingInputBar(
-                    text: $viewModel.inputText,
-                    isGenerating: viewModel.isGenerating,
-                    canSend: viewModel.canSend,
-                    onSend: { viewModel.sendMessage() },
-                    onStop: { viewModel.stopGeneration() }
-                )
-                .padding(.bottom, 8)
+                VStack(spacing: 0) {
+                    // ── Thinking / title-generation status pill ──────────────
+                    generatingStatusBanner
+
+                    FloatingInputBar(
+                        text: $viewModel.inputText,
+                        isGenerating: viewModel.isGenerating,
+                        canSend: viewModel.canSend,
+                        onSend: { viewModel.sendMessage() },
+                        onStop: { viewModel.stopGeneration() }
+                    )
+                    .padding(.bottom, 8)
+                }
             }
         }
+    }
+
+    // MARK: - Generating Status Banner
+
+    @ViewBuilder
+    private var generatingStatusBanner: some View {
+        let showThinking = viewModel.isGenerating
+        let showTitle    = viewModel.isGeneratingTitle
+        let show         = showThinking || showTitle
+
+        HStack(spacing: 6) {
+            ProgressView()
+                .scaleEffect(0.75)
+                .tint(Color(hue: 0.62, saturation: 0.7, brightness: 0.9))
+            Text(showTitle ? "Creating title…" : "Aura is thinking…")
+                .font(.caption.weight(.medium))
+                .foregroundStyle(.secondary)
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 7)
+        .glassEffect(.regular, in: Capsule())
+        .padding(.bottom, 6)
+        .opacity(show ? 1 : 0)
+        .offset(y: show ? 0 : 8)
+        .animation(.spring(response: 0.35, dampingFraction: 0.75), value: show)
     }
 
     // MARK: - Empty State
