@@ -7,15 +7,17 @@
 
 import SwiftUI
 
+/// Entry point view — delegates immediately to ChatView.
+/// Keeping ContentView as a thin router lets Xcode previews remain
+/// isolated per component without touching the app entry point.
 struct ContentView: View {
+
+    /// Persisted across launches. `true` = dark mode (default), `false` = light.
+    @AppStorage("isDarkMode") private var isDarkMode: Bool = true
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        ChatView(isDarkMode: $isDarkMode)
+            .preferredColorScheme(isDarkMode ? .dark : .light)
     }
 }
 

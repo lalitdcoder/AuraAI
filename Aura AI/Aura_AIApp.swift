@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct Aura_AIApp: App {
@@ -13,5 +14,6 @@ struct Aura_AIApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: [ChatThread.self, PersistentMessage.self])
     }
 }

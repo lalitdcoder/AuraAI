@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura AI-primary.dia",
+    "emit-module-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura AI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura AI-primary-emit-module.dia",
+    "pch" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura AI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura AI-primary.swiftdeps"
+  },
+  "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/Aura_AIApp.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/Aura_AIApp~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/ChatSchema.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatSchema~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/ChatView.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatView~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/ChatViewModel.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ChatViewModel~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/ContentView.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/ConversationHistoryView.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ConversationHistoryView~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/FloatingInputBar.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/FloatingInputBar~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/MessageCell.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/MessageCell~partial.swiftmodule"
+  },
+  "/Users/pavan/Desktop/Aura AI/Aura AI/ModelService.swift" : {
+    "const-values" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.swiftconstvalues",
+    "dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.d",
+    "diagnostics" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.dia",
+    "index-unit-output-path" : "/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.o",
+    "llvm-bc" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.bc",
+    "object" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.o",
+    "swift-dependencies" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService.swiftdeps",
+    "swiftmodule" : "/Users/pavan/Desktop/Aura AI/.build/DerivedData/Build/Intermediates.noindex/Aura AI.build/Debug-iphoneos/Aura AI.build/Objects-normal/arm64/ModelService~partial.swiftmodule"
+  }
+}

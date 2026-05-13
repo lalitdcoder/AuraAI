@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'Aura AI' in project 'Aura AI' (no dependencies)
